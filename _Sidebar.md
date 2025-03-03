@@ -2,7 +2,7 @@
 
 Aquí tienes el acceso directo a todas las secciones principales.
 
-[Proyecto](./Proyecto)
+[Explicación del Proyecto](./Proyecto)
 
 [Arquitectura](./Arquitectura)
 
